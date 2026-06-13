@@ -8,6 +8,11 @@ Adalah aplikasi console berbasis C++ yang dirancang untuk membantu pengguna meli
 5. Membatalkan tiket dengan batas waktu tertentu
 6. Menampilkan struktur kategori tiket
 7. Mengelola data konser melalui menu admin
+# Struktur Program Utama
+1. ()main sebagai pusat navigasi menu
+2. Fungsi inisialisasi data konser dan ketegori tiket
+3. Fungsi tampilan data, sorting, searching, pemesanan, cancel, dan admin
+4. Struktur data pendukung seperti Konser, Pembelian, Node, dan KetegoriTiket
 # Teknologi yang digunakan
 C++
 # Kelompok 7 
